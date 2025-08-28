@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "redhat.java",
+        "vscjava.vscode-spring-boot",
+        "ms-azuretools.vscode-docker",
+        "SonarSource.sonarlint-vscode"
+    ]
+}

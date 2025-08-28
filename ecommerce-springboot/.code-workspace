@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "path": "ecommerce-springboot"
+    }
+  ],
+  "settings": {
+    "java.home": "path/to/your/java/home",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "maven.executable.path": "path/to/your/maven",
+    "docker.dockerComposeFile": "docker-compose.yml",
+    "java.import.gradle.enabled": false,
+    "java.import.maven.enabled": true
+  }
+}

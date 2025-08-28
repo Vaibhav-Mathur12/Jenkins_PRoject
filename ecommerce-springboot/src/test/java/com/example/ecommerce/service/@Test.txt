@@ -1,0 +1,13 @@
+@Test
+public void testCreateProduct() {
+    Product productToSave = new Product(null, "Product 1", "Description 1", 10.0, 100);
+    Product savedProduct = new Product(1L, "Product 1", "Description 1", 10.0, 100); // Simulate DB-assigned ID
+
+    when(productRepository.save(any(Product.class))).thenReturn(savedProduct);
+
+    Product createdProduct = productService.createProduct(productToSave);
+
+    assertNotNull(createdProduct.getProductId());
+    assertEquals("Product 1", createdProduct.getName());
+    verify(productRepository, times(1)).save(any(Product.class));
+}
